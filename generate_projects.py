@@ -6,25 +6,25 @@ PROJECTS = [
         "perm": "drwxr-xr-x",
         "name": "Caelus",
         "stack": "Python / TS",
-        "desc": "Local-first AI desktop companion & agentic workspace for Windows",
+        "desc": "Local-first AI desktop companion & workspace for Windows",
     },
     {
         "perm": "drwxr-xr-x",
         "name": "GItAuto",
         "stack": "Python",
-        "desc": "Automated Git CLI for commits, diffs, changelogs & secret scanning",
+        "desc": "Automated Git CLI for commits, diffs & secret scanning",
     },
     {
         "perm": "drwxr-xr-x",
         "name": "BUSify",
         "stack": "JavaScript",
-        "desc": "Demand-aware college fleet allocation & capacitated routing",
+        "desc": "Demand-aware college fleet allocation & routing",
     },
     {
         "perm": "drwxr-xr-x",
         "name": "polyphonic-instrument-tagging",
         "stack": "Python / ML",
-        "desc": "Multi-label audio classification for musical instrument recognition",
+        "desc": "Multi-label audio classification for instruments",
     },
 ]
 
@@ -57,12 +57,12 @@ def build_projects_svg(filepath, is_dark=True):
     for i, p in enumerate(PROJECTS):
         y = start_y + i * row_gap
         rows_svg.append(
-            f'<text x="24" y="{y}" font-family="\'Lucida Console\', \'Courier New\', monospace" font-size="13px">'
+            f'<text x="24" y="{y}" font-family="\'Lucida Console\', \'Courier New\', monospace" font-size="12px">'
             f'<tspan fill="{dim}">{escape(p["perm"])}</tspan>'
-            f'<tspan dx="14" fill="{red}" font-weight="bold">./</tspan>'
+            f'<tspan dx="12" fill="{red}" font-weight="bold">./</tspan>'
             f'<tspan fill="{green}" font-weight="bold">{escape(p["name"])}</tspan>'
-            f'<tspan x="345" fill="{dim}">[{escape(p["stack"])}]</tspan>'
-            f'<tspan x="468" fill="{text}">{escape(p["desc"])}</tspan>'
+            f'<tspan x="375" fill="{dim}">[{escape(p["stack"])}]</tspan>'
+            f'<tspan x="490" fill="{text}">{escape(p["desc"])}</tspan>'
             f'</text>'
         )
         if i < len(PROJECTS) - 1:
