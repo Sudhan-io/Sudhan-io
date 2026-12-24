@@ -13,3 +13,12 @@
     <img alt="GitHub contribution snake" src="./dist/github-snake.svg">
   </picture>
 </p>
+
+<p align="center">
+  <a href="https://github.com/Sudhan-io?tab=repositories">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./dist/projects-dark.svg">
+      <img alt="Featured Projects" src="./dist/projects-light.svg">
+    </picture>
+  </a>
+</p>
