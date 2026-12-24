@@ -2,7 +2,7 @@ import os
 from lxml import etree
 
 SVG_NS = "http://www.w3.org/2000/svg"
-etree.register_namespace("", SVG_NS)
+#etree.register_namespace("", SVG_NS)
 
 
 def el(tag, attrib=None, text=None):
@@ -34,7 +34,6 @@ def style_snake_svg(filepath, is_dark=True):
     nw = vw + pad_x * 2
     nh = vh + pad_top + pad_bottom
 
-    # Match the exact 985px width of dark_mode.svg / light_mode.svg
     target_w = 985
     target_h = round(target_w * (nh / nw))
     root.set("viewBox", f"{nx:.1f} {ny:.1f} {nw:.1f} {nh:.1f}")
@@ -42,22 +41,33 @@ def style_snake_svg(filepath, is_dark=True):
     root.set("height", f"{target_h}px")
 
     if is_dark:
-        bg_fill = "#050a07"
-        border_stroke = "#163824"
-        divider_stroke = "#102b1b"
         title_fill = "#33ff66"
         live_fill = "#ff2a2a"
-        scan_opacity = "0.22"
+        divider_stroke = "#102b1b"
         css = """
         :root, svg {
-          --cb: #102418 !important;
+          --cb: #163322 !important;
           --cs: #ff2a2a !important;
-          --ce: #0b1610 !important;
-          --c0: #0b1610 !important;
+          --ce: #0e1c14 !important;
+          --c0: #0e1c14 !important;
           --c1: #0e4429 !important;
           --c2: #006d32 !important;
           --c3: #26a641 !important;
           --c4: #33ff66 !important;
+        }
+        rect.crt-bg {
+          fill: #050a07 !important;
+          stroke: #163824 !important;
+          stroke-width: 1.5px !important;
+        }
+        rect.crt-pat {
+          fill: #000000 !important;
+          fill-opacity: 0.22 !important;
+          stroke: none !important;
+        }
+        rect.crt-scan {
+          fill: url(#crt-scanlines) !important;
+          stroke: none !important;
         }
         .s { fill: #ff2a2a !important; filter: url(#snake-glow); }
         .s.s0 { fill: #ff6666 !important; }
@@ -67,12 +77,9 @@ def style_snake_svg(filepath, is_dark=True):
         .u { filter: url(#green-glow); }
         """
     else:
-        bg_fill = "#f3f6f4"
-        border_stroke = "#d0d7de"
-        divider_stroke = "#dde3e8"
         title_fill = "#1f2328"
         live_fill = "#cf222e"
-        scan_opacity = "0.03"
+        divider_stroke = "#dde3e8"
         css = """
         :root, svg {
           --cb: #d8dee4 !important;
@@ -83,6 +90,20 @@ def style_snake_svg(filepath, is_dark=True):
           --c2: #40c463 !important;
           --c3: #30a14e !important;
           --c4: #216e39 !important;
+        }
+        rect.crt-bg {
+          fill: #f3f6f4 !important;
+          stroke: #d0d7de !important;
+          stroke-width: 1.5px !important;
+        }
+        rect.crt-pat {
+          fill: #000000 !important;
+          fill-opacity: 0.03 !important;
+          stroke: none !important;
+        }
+        rect.crt-scan {
+          fill: url(#crt-scanlines) !important;
+          stroke: none !important;
         }
         .s { fill: #cf222e !important; }
         .s.s0 { fill: #ff3b47 !important; }
@@ -121,17 +142,14 @@ def style_snake_svg(filepath, is_dark=True):
         "width": "4", "height": "4",
         "patternUnits": "userSpaceOnUse"
     })
-    scan.append(el("rect", {
-        "width": "4", "height": "2",
-        "fill": "#000000", "fill-opacity": scan_opacity
-    }))
+    scan.append(el("rect", {"class": "crt-pat", "width": "4", "height": "2"}))
     defs.append(scan)
 
     bg = el("rect", {
+        "class": "crt-bg",
         "x": f"{nx + 0.75:.2f}", "y": f"{ny + 0.75:.2f}",
         "width": f"{nw - 1.5:.2f}", "height": f"{nh - 1.5:.2f}",
-        "rx": "14", "fill": bg_fill,
-        "stroke": border_stroke, "stroke-width": "1.5"
+        "rx": "14"
     })
 
     header_y = ny + 22.0
@@ -166,9 +184,10 @@ def style_snake_svg(filepath, is_dark=True):
 
     root.append(el("style", text=css))
     root.append(el("rect", {
+        "class": "crt-scan",
         "x": f"{nx:.1f}", "y": f"{ny:.1f}",
         "width": f"{nw:.1f}", "height": f"{nh:.1f}",
-        "rx": "14", "fill": "url(#crt-scanlines)",
+        "rx": "14",
         "pointer-events": "none"
     }))
 
