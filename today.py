@@ -8,6 +8,9 @@ import hashlib
 from PIL import Image
 import glob
 from PIL import Image, ImageOps
+import base64
+import io
+
 
 
 # Fine-grained personal access token with All Repositories access:
@@ -302,38 +305,29 @@ def stars_counter(data):
     return total_stars
 
 
-def update_svg_ascii(root, is_dark=True, width=72):
+def update_svg_ascii(root, is_dark=True):
     """
-    Converts assets/avatar.* to high-detail 70-char ASCII and injects it into the SVG's .ascii block.
+    Embeds assets/ascii.png as Base64 into the SVG's #ascii_img element.
     """
-    matches = glob.glob('assets/avatar.*')
+    matches = glob.glob('assets/ascii.*')
     if not matches:
         return
 
-    ascii_block = root.find(".//*[@class='ascii']")
-    if ascii_block is None:
+    img_el = root.find(".//*[@id='ascii_img']")
+    if img_el is None:
         return
 
-    tspans = ascii_block.findall("{*}tspan")
-    if not tspans:
-        return
+    img = Image.open(matches[0])
+    w, h = img.size
+    # Crop bottom 8% to remove the website watermark
+    img = img.crop((0, 0, w, int(h * 0.92)))
+    img.thumbnail((710, 710), Image.Resampling.LANCZOS)
 
-    height = len(tspans)
-    # 70-character detailed ramp (matches 'Detailed' mode)
-    ramp = " .'`^\",:;Il!i><~+_-?][}{1)(|\\/tfjrxnuvczXYUJCLQ0OZmwqpdbkhao*#MW&8%B@$"
-    chars = ramp if is_dark else ramp[::-1]
+    buf = io.BytesIO()
+    img.save(buf, format='PNG', optimize=True)
+    b64 = base64.b64encode(buf.getvalue()).decode('utf-8')
+    img_el.set('href', f'data:image/png;base64,{b64}')
 
-    img = Image.open(matches[0]).convert('L')
-    img = ImageOps.autocontrast(img, cutoff=2)
-    img = img.resize((width, height), Image.Resampling.LANCZOS)
-    pixels = list(img.getdata())
-
-    for row in range(height):
-        line = ""
-        for col in range(width):
-            pixel = pixels[row * width + col]
-            line += chars[pixel * (len(chars) - 1) // 255]
-        tspans[row].text = line
 
 
 

@@ -16,8 +16,9 @@
   </style>
 
     <rect width="985px" height="565px" fill="#f3f6f4" rx="15"/>
+  <image id="ascii_img" x="15" y="105" width="355" height="355" preserveAspectRatio="xMidYMid meet" href=""/>
 
-  <text x="15" y="30" fill="#1f2328" font-size="8px" class="ascii">
+  <!-- <text x="15" y="30" fill="#1f2328" font-size="8px" class="ascii">
     <tspan x="15" y="30"> </tspan>
     <tspan x="15" y="40.5"> </tspan>
     <tspan x="15" y="51"> </tspan>
@@ -66,7 +67,7 @@
     <tspan x="15" y="502.5"> </tspan>
     <tspan x="15" y="513"> </tspan>
     <tspan x="15" y="523.5"> </tspan>
-  </text>
+  </text> -->
 
 
   <text x="390" y="30" fill="#1f2328">
