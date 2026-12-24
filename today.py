@@ -311,22 +311,40 @@ def update_svg_ascii(root, is_dark=True):
     """
     matches = glob.glob('assets/ascii.*')
     if not matches:
+        print("Warning: No assets/ascii.* file found")
         return
 
     img_el = root.find(".//*[@id='ascii_img']")
     if img_el is None:
+        print("Warning: No #ascii_img element found in SVG")
         return
 
-    img = Image.open(matches[0])
+    img = Image.open(matches[0]).convert('RGBA')
     w, h = img.size
     # Crop bottom 8% to remove the website watermark
     img = img.crop((0, 0, w, int(h * 0.92)))
-    img.thumbnail((710, 710), Image.Resampling.LANCZOS)
+
+    # Make pure-black background transparent; invert characters for light mode
+    pixels = img.getdata()
+    new_pixels = []
+    for r, g, b, a in pixels:
+        if r < 15 and g < 15 and b < 15:
+            new_pixels.append((0, 0, 0, 0))
+        elif not is_dark:
+            new_pixels.append((255 - r, 255 - g, 255 - b, a))
+        else:
+            new_pixels.append((r, g, b, a))
+    img.putdata(new_pixels)
+    img.thumbnail((520, 520), Image.Resampling.LANCZOS)
 
     buf = io.BytesIO()
     img.save(buf, format='PNG', optimize=True)
     b64 = base64.b64encode(buf.getvalue()).decode('utf-8')
-    img_el.set('href', f'data:image/png;base64,{b64}')
+    data_uri = f'data:image/png;base64,{b64}'
+    img_el.set('href', data_uri)
+    img_el.set('{http://www.w3.org/1999/xlink}href', data_uri)
+    print(f"Embedded {matches[0]} ({len(b64)} base64 chars, dark={is_dark})")
+
 
 
 
