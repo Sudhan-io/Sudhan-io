@@ -1,16 +1,17 @@
-<svg xmlns="http://www.w3.org/2000/svg" font-family="&#39;Lucida Console&#39;, &#39;Courier New&#39;, monospace" width="985px" height="565px" font-size="15.5px">
+<?xml version='1.0' encoding='UTF-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" font-family="'Lucida Console', 'Courier New', monospace" width="985px" height="565px" font-size="15.5px">
   <defs>
     
     <filter id="crt-glow" x="-10%" y="-10%" width="120%" height="120%">
-      <feGaussianBlur stdDeviation="1.4" result="blur" />
+      <feGaussianBlur stdDeviation="1.4" result="blur"/>
       <feMerge>
-        <feMergeNode in="blur" />
-        <feMergeNode in="SourceGraphic" />
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
       </feMerge>
     </filter>
     
     <pattern id="scanlines" width="4" height="4" patternUnits="userSpaceOnUse">
-      <rect width="4" height="2" fill="#000000" fill-opacity="0.28" />
+      <rect width="4" height="2" fill="#000000" fill-opacity="0.28"/>
     </pattern>
   </defs>
 
@@ -24,57 +25,57 @@
   </style>
 
   
-  <rect width="985px" height="565px" fill="#060d08" rx="15" />
+  <rect width="985px" height="565px" fill="#060d08" rx="15"/>
 
   <text x="15" y="30" fill="#33ff66" font-size="8px" class="ascii" filter="url(#crt-glow)">
-    <tspan x="15" y="30"> </tspan>
-    <tspan x="15" y="40.5"> </tspan>
-    <tspan x="15" y="51"> </tspan>
-    <tspan x="15" y="61.5"> </tspan>
-    <tspan x="15" y="72"> </tspan>
-    <tspan x="15" y="82.5"> </tspan>
-    <tspan x="15" y="93"> </tspan>
-    <tspan x="15" y="103.5"> </tspan>
-    <tspan x="15" y="114"> </tspan>
-    <tspan x="15" y="124.5"> </tspan>
-    <tspan x="15" y="135"> </tspan>
-    <tspan x="15" y="145.5"> </tspan>
-    <tspan x="15" y="156"> </tspan>
-    <tspan x="15" y="166.5"> </tspan>
-    <tspan x="15" y="177"> </tspan>
-    <tspan x="15" y="187.5"> </tspan>
-    <tspan x="15" y="198"> </tspan>
-    <tspan x="15" y="208.5"> </tspan>
-    <tspan x="15" y="219"> </tspan>
-    <tspan x="15" y="229.5"> </tspan>
-    <tspan x="15" y="240"> </tspan>
-    <tspan x="15" y="250.5"> </tspan>
-    <tspan x="15" y="261"> </tspan>
-    <tspan x="15" y="271.5"> </tspan>
-    <tspan x="15" y="282"> </tspan>
-    <tspan x="15" y="292.5"> </tspan>
-    <tspan x="15" y="303"> </tspan>
-    <tspan x="15" y="313.5"> </tspan>
-    <tspan x="15" y="324"> </tspan>
-    <tspan x="15" y="334.5"> </tspan>
-    <tspan x="15" y="345"> </tspan>
-    <tspan x="15" y="355.5"> </tspan>
-    <tspan x="15" y="366"> </tspan>
-    <tspan x="15" y="376.5"> </tspan>
-    <tspan x="15" y="387"> </tspan>
-    <tspan x="15" y="397.5"> </tspan>
-    <tspan x="15" y="408"> </tspan>
-    <tspan x="15" y="418.5"> </tspan>
-    <tspan x="15" y="429"> </tspan>
-    <tspan x="15" y="439.5"> </tspan>
-    <tspan x="15" y="450"> </tspan>
-    <tspan x="15" y="460.5"> </tspan>
-    <tspan x="15" y="471"> </tspan>
-    <tspan x="15" y="481.5"> </tspan>
-    <tspan x="15" y="492"> </tspan>
-    <tspan x="15" y="502.5"> </tspan>
-    <tspan x="15" y="513"> </tspan>
-    <tspan x="15" y="523.5"> </tspan>
+    <tspan x="15" y="30">OZmmwwwwqppdbbkkkhaaoo**####MWW&amp;&amp;&amp;88%BBBB@@@$@@@@@@$$@@@@B@@@@@@@@@@B%8&amp;</tspan>
+    <tspan x="15" y="40.5">mZZmmwwwqppdbbkkhhaaao**####MWW&amp;&amp;888%BBBBBBB@@@$$@@$@@$@@@@@@@@@@@@@B%&amp;W</tspan>
+    <tspan x="15" y="51">OZmmmwwwqqpddbkkkkhahao***##MMW&amp;&amp;&amp;&amp;&amp;88%%BBBBB@@@@@@BBB@@BBBBBBBBBBBB%&amp;WM</tspan>
+    <tspan x="15" y="61.5">OZmmmmwwqppddbbbkkhhaao***###WWW&amp;&amp;&amp;8888%%%BBBBBBBBBBB%BBB%%%%%%88888&amp;WM#</tspan>
+    <tspan x="15" y="72">OZZmmmwqqqpddbkkkhhhaaoo***###WWWW&amp;88%%%%%%%%BBBBBBBBB%%%8%8&amp;8&amp;&amp;&amp;WWWWM#*</tspan>
+    <tspan x="15" y="82.5">OOZZZmwqqppdbbkkkhhhaao*****##MMWW&amp;&amp;&amp;8&amp;88888%%B%%%%%%%88888&amp;W&amp;&amp;&amp;WMM#M#**</tspan>
+    <tspan x="15" y="93">0OZZmmwwqqpddbkkhkhaaaoo*****#MMMWWWWW&amp;W&amp;&amp;&amp;&amp;88888%888&amp;&amp;&amp;&amp;&amp;&amp;WWWWWM##****o</tspan>
+    <tspan x="15" y="103.5">0OOZmmwwwqppddbkkhhhaaooo***######MWMMWWW&amp;&amp;WW&amp;&amp;&amp;&amp;&amp;&amp;&amp;&amp;&amp;WW&amp;WWWM#M##***oooo</tspan>
+    <tspan x="15" y="114">00OZmmwwwqqppbkkkhhhaaoo****#####MMWMWWWWW&amp;WW&amp;&amp;&amp;WWW&amp;W&amp;WWWWMMM*#**oooaoo*</tspan>
+    <tspan x="15" y="124.5">0OZmmmwwqqpddbkkhhhaaooo***#####MMMWWWWWW&amp;&amp;&amp;&amp;&amp;&amp;&amp;&amp;&amp;&amp;&amp;&amp;&amp;&amp;WWWMMM##****oao*o</tspan>
+    <tspan x="15" y="135">0OZZmmwwqppdbbkhhhhaoooo***######MMMMMMMWW&amp;W&amp;8888&amp;&amp;&amp;&amp;&amp;&amp;&amp;WWWWMM###*ooao**</tspan>
+    <tspan x="15" y="145.5">OOZmwwwwqpdbbkkhhaaaaooo***#*M&amp;8%%88%88&amp;&amp;WM&amp;&amp;&amp;8%88&amp;&amp;888&amp;&amp;&amp;WWWWMMM#*oo***</tspan>
+    <tspan x="15" y="156">OOmmmwwqppdbbkkhhaaaaooo***#&amp;#dQ0JYU0dh*WB%WWW&amp;8&amp;&amp;888888&amp;&amp;&amp;&amp;W&amp;WWM##*****</tspan>
+    <tspan x="15" y="166.5">OZmmmwqqppddbkhhhhaaaao***W*z}i;||lli&lt;+-}fw8$B%8888%888&amp;&amp;88&amp;&amp;WWMM##****#</tspan>
+    <tspan x="15" y="177">OZZmwwwppddbkhhhhhaaaoo*#*h),Ili[I:::;Illi&gt;1JdoaW8%%%8%888&amp;&amp;WWWMMM##**#M</tspan>
+    <tspan x="15" y="187.5">OZZmwqqppddbkkkhhhaoooo#h0\l!;,",;I!I:,l&gt;~iI;i1m&amp;88%888888&amp;&amp;&amp;WWWMM#M##MW</tspan>
+    <tspan x="15" y="198">OOmmwqqpddbbkhhhaaooo**MOc-l!"^",::;lI::Il!!iil}ma*%8%%%%%8&amp;&amp;&amp;WWWWM##MMW</tspan>
+    <tspan x="15" y="208.5">OZmmwwqpddbkkhhhaaaao**W0~I:,^^^^"",,:::;,":I;I;&lt;OM%B%%%BB%888&amp;#MWWM#MMW</tspan>
+    <tspan x="15" y="219">Ommwwqqdddbkkhhaaaooo**&amp;f,;::""^^^^"""",I;""::::;\*%&amp;B%%%BB%B88WW&amp;&amp;&amp;WWW&amp;</tspan>
+    <tspan x="15" y="229.5">Zmmwqppdddbbkhhaaoo*o*#%rlll;:"`^^,:,,:;::I:::::ll(YoB$@BBBB%%%%%8&amp;&amp;&amp;&amp;&amp;&amp;</tspan>
+    <tspan x="15" y="240">ZZmwwqppdbbkhhhaaaoo**#%[,i&gt;~&lt;i;::IIIIii:";;","",!ix$dCW$BBBBB%%88&amp;8&amp;W&amp;&amp;</tspan>
+    <tspan x="15" y="250.5">ZZmwqqppddbkhhaaaooooo80I_iI&gt;&gt;~}~~+~~~~[l,^:,""",;;+XJi}p$BBBB%8%88%&amp;&amp;&amp;8</tspan>
+    <tspan x="15" y="261">Zmmwwqppddbkkhaaaoooo#ofvL{i^;\Ccv]iii'+-""`^""",:;:!~&gt;!{&amp;$BBB88%%8%8&amp;&amp;&amp;</tspan>
+    <tspan x="15" y="271.5">ZZmwwqppddbkkhaaaaoooW0fYCOU;)QQwmut{~^l_","^^^"",:;!~&lt;-]XBBBB%%%%%%8&amp;&amp;&amp;</tspan>
+    <tspan x="15" y="282">OZmwwqppddbkkhhaaaao*MUfcX01!v0QLCCCv|__&lt;;;``^",,,,:;!~[[/8@BB%%%%%B%88&amp;</tspan>
+    <tspan x="15" y="292.5">OZmmwwqppdbkkhhhhaaoo#YvcCz?xQZZ0nYJvu}|{ll,^,;;;:",l&lt;_?1ZBB%B%88%%B%88&amp;</tspan>
+    <tspan x="15" y="303">OOZmwwqppdbbkkhhhaaao#mLYv)tXQppOY/_&lt;+I1X\{+I":,`:lI&gt;/xLo%%B%B%%%%8%8&amp;88</tspan>
+    <tspan x="15" y="313.5">OOZmwwwpppddbkhhhhaao#muCrruY0wpZQu|?_-/Cz)&gt;lI,~(,I!+UM@@%B%%%8%%%8%8&amp;8&amp;</tspan>
+    <tspan x="15" y="324">0OZZmwwqqpddbbkkkhhha*bzCrnvYCL0OLnttrjrf)-?~-?vpf-}0&amp;@B%%%%88%8&amp;&amp;888WWM</tspan>
+    <tspan x="15" y="334.5">0OOZmmwwqppddbbkkkhhhobYcjccucJQQJrrvunvxxtjrjjj\j\\X8%88%%%88&amp;&amp;8&amp;&amp;8&amp;&amp;WM</tspan>
+    <tspan x="15" y="345">Q0OZZmmwwqpppdbbbbkkkoZcufXYcuU0OnjLJYXJznwW%%8obdmr1q@&amp;&amp;&amp;8&amp;&amp;&amp;&amp;&amp;&amp;&amp;&amp;&amp;W&amp;WW</tspan>
+    <tspan x="15" y="355.5">Q00OZZmmwqqppdddbdkbkaJzr/cYXvXQOnjUXzvUfL$$$$Wk*h*d1m@&amp;&amp;&amp;WWW&amp;WWWWWW&amp;WWM</tspan>
+    <tspan x="15" y="366">QQ0OOOmmwwwwqppdpddbhpvYx1xXUuuUx]rJYzzLtw@@@@Mk*abo(OBWWWWWWWWMMWWWWWM#</tspan>
+    <tspan x="15" y="376.5">LQQQ0OZZmmwwwqppppddhLxXz|(xcutf|_rUzcYJtm$@$$BMoaW8|Q%MMMMMM#####MMM##*</tspan>
+    <tspan x="15" y="387">CLLQ00OZZZmmwwqqpppdbunczn){tncxx/nCYYUJjm$@@@@&amp;#*&amp;B\U8**#**#*o***o##*oa</tspan>
+    <tspan x="15" y="397.5">JJCLQQ0OOZOOmmwwmwwbOfncYvt?i]xvr}rJYzzJtO@B@@#h#MaM/c&amp;******ooooaaaoaah</tspan>
+    <tspan x="15" y="408">UJJLQLQ00OOOZZwddpdmxxnzYcnr{l&lt;1)-xJXvcUjQ$%B@abM#o*\nMoahaaoaahaaaaahhk</tspan>
+    <tspan x="15" y="418.5">YUJCCLLQQQ0OmpO/)czjjvrcYvxrj)&lt;:,lrcvcczcjdB@$@#aohU/r*hkkkhhhhkkhhhkhbd</tspan>
+    <tspan x="15" y="429">YYUUJCL0OmwmLni;1\fxnvtvUznrjt_:"IxunnnuUUxvXXYYzcnxn/okkkbbkhkkbkkkkkbd</tspan>
+    <tspan x="15" y="439.5">zXUL00LYvf1~;::fYvuuvc/xUzvj)~Il&gt;&lt;fjtfxvXJCXcccvuxuvrnobbbbbbbbbdbbbkbpp</tspan>
+    <tspan x="15" y="450">JJcx|_l,'. '^:&lt;rUvcvcv\fznx\[_+][+1fnj{[1\uczuunxxrxrvapdddddddpddddbdpw</tspan>
+    <tspan x="15" y="460.5">{&lt;"' .'''`````I}zzccuvf|r\{?__?[[&lt;)dbX1)+&gt;&lt;~{|jxrjrf\u#kpqpppppqqqqppqqw</tspan>
+    <tspan x="15" y="471">  .'''''...'''`ijYcuuJufn)}1(\(}?~\CQYYvjvx1&lt;!&gt;{)/\/|[rYwdwmmmwmmmmwwmmZ</tspan>
+    <tspan x="15" y="481.5">               .,!!!&gt;~~~+l&lt;-[[+i!l?[)rnxuYCCzt?i~{)(|i`"~cwdpdddddddddpq</tspan>
+    <tspan x="15" y="492">                                       .'`^^^""`'`^":^''. &gt;{{)(|\/tjxnnn</tspan>
+    <tspan x="15" y="502.5">                                                                        </tspan>
+    <tspan x="15" y="513">                                                                        </tspan>
+    <tspan x="15" y="523.5">                                                                        </tspan>
   </text>
 
 
@@ -82,7 +83,7 @@
     <tspan x="390" y="30">Sudhan@GitHub</tspan>
     <tspan x="390" y="50" class="cc">——————————————————————————————————————————————</tspan>
     <tspan x="390" y="70" class="cc">. </tspan><tspan class="key">OS</tspan>:<tspan class="cc"> ..................... </tspan><tspan class="value">Windows 11, Fedora</tspan>
-    <tspan x="390" y="90" class="cc">. </tspan><tspan class="key">Uptime</tspan>:<tspan class="cc" id="age_data_dots"> ................ </tspan><tspan class="value" id="age_data">19 years, 10 months, 3 days</tspan>
+    <tspan x="390" y="90" class="cc">. </tspan><tspan class="key">Uptime</tspan>:<tspan class="cc" id="age_data_dots"> ...................... </tspan><tspan class="value" id="age_data">19 years, 10 months, 3 days</tspan>
     <tspan x="390" y="110" class="cc">. </tspan><tspan class="key">Role</tspan>:<tspan class="cc"> ............... </tspan><tspan class="value">CS Undergrad (AI &amp; ML)</tspan>
     <tspan x="390" y="130" class="cc">. </tspan><tspan class="key">Scholar</tspan>:<tspan class="cc"> ....... </tspan><tspan class="value">Amazon ML Summer School '26</tspan>
     <tspan x="390" y="150" class="cc">. </tspan>
@@ -100,11 +101,11 @@
     <tspan x="390" y="410" class="cc">. </tspan><tspan class="key">LinkedIn</tspan>:<tspan class="cc"> ....... </tspan><tspan class="value">linkedin.com/in/sudhand007</tspan>
     <tspan x="390" y="450">- GitHub Stats</tspan>
     <tspan x="390" y="470" class="cc">——————————————————————————————————————————————</tspan>
-    <tspan x="390" y="490" class="cc">. </tspan><tspan class="key">Repos</tspan>:<tspan class="cc" id="repo_data_dots"> .... </tspan><tspan class="value" id="repo_data">0</tspan> {<tspan class="key">Contributed</tspan>: <tspan class="value" id="contrib_data">0</tspan>} | <tspan class="key">Stars</tspan>:<tspan class="cc" id="star_data_dots"> .......... </tspan><tspan class="value" id="star_data">0</tspan>
-    <tspan x="390" y="510" class="cc">. </tspan><tspan class="key">Commits</tspan>:<tspan class="cc" id="commit_data_dots"> ................... </tspan><tspan class="value" id="commit_data">0</tspan> | <tspan class="key">Followers</tspan>:<tspan class="cc" id="follower_data_dots"> ...... </tspan><tspan class="value" id="follower_data">0</tspan>
-    <tspan x="390" y="530" class="cc">. </tspan><tspan class="key">Lines of Code on GitHub</tspan>:<tspan class="cc" id="loc_data_dots"> ..... </tspan><tspan class="value" id="loc_data">0</tspan> ( <tspan class="addColor" id="loc_add">0</tspan><tspan class="addColor">++</tspan>, <tspan id="loc_del_dots"> </tspan><tspan class="delColor" id="loc_del">0</tspan><tspan class="delColor">--</tspan> )
+    <tspan x="390" y="490" class="cc">. </tspan><tspan class="key">Repos</tspan>:<tspan class="cc" id="repo_data_dots"> .... </tspan><tspan class="value" id="repo_data">33</tspan> {<tspan class="key">Contributed</tspan>: <tspan class="value" id="contrib_data">37</tspan>} | <tspan class="key">Stars</tspan>:<tspan class="cc" id="star_data_dots"> ............. </tspan><tspan class="value" id="star_data">0</tspan>
+    <tspan x="390" y="510" class="cc">. </tspan><tspan class="key">Commits</tspan>:<tspan class="cc" id="commit_data_dots"> ................... </tspan><tspan class="value" id="commit_data">789</tspan> | <tspan class="key">Followers</tspan>:<tspan class="cc" id="follower_data_dots"> ........ </tspan><tspan class="value" id="follower_data">16</tspan>
+    <tspan x="390" y="530" class="cc">. </tspan><tspan class="key">Lines of Code on GitHub</tspan>:<tspan class="cc" id="loc_data_dots">. </tspan><tspan class="value" id="loc_data">666,677</tspan> ( <tspan class="addColor" id="loc_add">743,032</tspan><tspan class="addColor">++</tspan>, <tspan id="loc_del_dots"> </tspan><tspan class="delColor" id="loc_del">76,355</tspan><tspan class="delColor">--</tspan> )
   </text>
 
   
-  <rect width="985px" height="565px" fill="url(#scanlines)" rx="15" />
+  <rect width="985px" height="565px" fill="url(#scanlines)" rx="15"/>
 </svg>
