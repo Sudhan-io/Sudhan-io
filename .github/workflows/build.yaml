@@ -12,6 +12,7 @@ on:
       - 'today.py'
       - 'style_snake.py'
       - 'generate_projects.py'
+      - 'generate_telemetry.py'
       - '.github/workflows/build.yaml'
 
 
@@ -50,9 +51,15 @@ jobs:
 
       - name: Style contribution snake (CRT theme)
         run: python style_snake.py
-        
+
       - name: Generate featured projects CRT card
         run: python generate_projects.py
+      - name: Generate telemetry and MOTD CRT cards
+        env:
+          ACCESS_TOKEN: ${{ secrets.ACCESS_TOKEN }}
+          USER_NAME: Sudhan-io
+          LEETCODE_USER: sudhan-io
+        run: python generate_telemetry.py
 
 
       - name: Commit and push updates

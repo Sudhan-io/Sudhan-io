@@ -324,17 +324,14 @@ def update_svg_ascii(root, is_dark=True):
     # Crop bottom 8% to remove the website watermark
     img = img.crop((0, 0, w, int(h * 0.92)))
 
-    # Make pure-black background transparent; invert characters for light mode
-    pixels = img.getdata()
-    new_pixels = []
-    for r, g, b, a in pixels:
-        if r < 15 and g < 15 and b < 15:
-            new_pixels.append((0, 0, 0, 0))
-        elif not is_dark:
-            new_pixels.append((255 - r, 255 - g, 255 - b, a))
-        else:
-            new_pixels.append((r, g, b, a))
-    img.putdata(new_pixels)
+    # Blend background in dark mode; keep original dark portrait in light mode
+    if is_dark:
+        pixels = img.getdata()
+        img.putdata([
+            (0, 0, 0, 0) if (r < 15 and g < 15 and b < 15) else (r, g, b, a)
+            for r, g, b, a in pixels
+        ])
+
     img.thumbnail((520, 520), Image.Resampling.LANCZOS)
 
     buf = io.BytesIO()
@@ -349,19 +346,24 @@ def update_svg_ascii(root, is_dark=True):
 
 
 
+
 def svg_overwrite(filename, age_data, commit_data, star_data, repo_data, contrib_data, follower_data, loc_data):
     tree = etree.parse(filename)
     root = tree.getroot()
     update_svg_ascii(root, is_dark=('dark' in filename))
-    justify_format(root, 'age_data', age_data, 49)
+    justify_format(root, 'age_data', age_data, 45)
     justify_format(root, 'commit_data', commit_data, 22)
     justify_format(root, 'star_data', star_data, 14)
     justify_format(root, 'repo_data', repo_data, 6)
     justify_format(root, 'contrib_data', contrib_data)
     justify_format(root, 'follower_data', follower_data, 10)
-    justify_format(root, 'loc_data', loc_data[2], 9)
+    justify_format(root, 'loc_data', loc_data[2], 8)
     justify_format(root, 'loc_add', loc_data[0])
     justify_format(root, 'loc_del', loc_data[1], 7)
+    from datetime import datetime as dt, timezone, timedelta
+    sync_el = root.find(".//*[@id='last_sync']")
+    if sync_el is not None:
+        sync_el.text = dt.now(timezone(timedelta(hours=5, minutes=30))).strftime('%Y-%m-%d %H:%M IST')
     tree.write(filename, encoding='utf-8', xml_declaration=True)
 
 
