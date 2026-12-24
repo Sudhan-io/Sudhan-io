@@ -26,34 +26,57 @@
   
   <rect width="985px" height="565px" fill="#060d08" rx="15" />
 
-  <text x="15" y="30" fill="#33ff66" class="ascii" filter="url(#crt-glow)">
-    <tspan x="15" y="30">                                          </tspan>
-    <tspan x="15" y="50">                                          </tspan>
-    <tspan x="15" y="70">                                          </tspan>
-    <tspan x="15" y="90">                                          </tspan>
-    <tspan x="15" y="110">                                          </tspan>
-    <tspan x="15" y="130">                                          </tspan>
-    <tspan x="15" y="150">                                          </tspan>
-    <tspan x="15" y="170">                                          </tspan>
-    <tspan x="15" y="190">                                          </tspan>
-    <tspan x="15" y="210">                                          </tspan>
-    <tspan x="15" y="230">                                          </tspan>
-    <tspan x="15" y="250">                                          </tspan>
-    <tspan x="15" y="270">                                          </tspan>
-    <tspan x="15" y="290">                                          </tspan>
-    <tspan x="15" y="310">                                          </tspan>
-    <tspan x="15" y="330">                                          </tspan>
-    <tspan x="15" y="350">                                          </tspan>
-    <tspan x="15" y="370">                                          </tspan>
-    <tspan x="15" y="390">                                          </tspan>
-    <tspan x="15" y="410">                                          </tspan>
-    <tspan x="15" y="430">                                          </tspan>
-    <tspan x="15" y="450">                                          </tspan>
-    <tspan x="15" y="470">                                          </tspan>
-    <tspan x="15" y="490">                                          </tspan>
-    <tspan x="15" y="510">                                          </tspan>
-    <tspan x="15" y="530">                                          </tspan>
+  <text x="15" y="30" fill="#33ff66" font-size="8px" class="ascii" filter="url(#crt-glow)">
+    <tspan x="15" y="30"> </tspan>
+    <tspan x="15" y="40.5"> </tspan>
+    <tspan x="15" y="51"> </tspan>
+    <tspan x="15" y="61.5"> </tspan>
+    <tspan x="15" y="72"> </tspan>
+    <tspan x="15" y="82.5"> </tspan>
+    <tspan x="15" y="93"> </tspan>
+    <tspan x="15" y="103.5"> </tspan>
+    <tspan x="15" y="114"> </tspan>
+    <tspan x="15" y="124.5"> </tspan>
+    <tspan x="15" y="135"> </tspan>
+    <tspan x="15" y="145.5"> </tspan>
+    <tspan x="15" y="156"> </tspan>
+    <tspan x="15" y="166.5"> </tspan>
+    <tspan x="15" y="177"> </tspan>
+    <tspan x="15" y="187.5"> </tspan>
+    <tspan x="15" y="198"> </tspan>
+    <tspan x="15" y="208.5"> </tspan>
+    <tspan x="15" y="219"> </tspan>
+    <tspan x="15" y="229.5"> </tspan>
+    <tspan x="15" y="240"> </tspan>
+    <tspan x="15" y="250.5"> </tspan>
+    <tspan x="15" y="261"> </tspan>
+    <tspan x="15" y="271.5"> </tspan>
+    <tspan x="15" y="282"> </tspan>
+    <tspan x="15" y="292.5"> </tspan>
+    <tspan x="15" y="303"> </tspan>
+    <tspan x="15" y="313.5"> </tspan>
+    <tspan x="15" y="324"> </tspan>
+    <tspan x="15" y="334.5"> </tspan>
+    <tspan x="15" y="345"> </tspan>
+    <tspan x="15" y="355.5"> </tspan>
+    <tspan x="15" y="366"> </tspan>
+    <tspan x="15" y="376.5"> </tspan>
+    <tspan x="15" y="387"> </tspan>
+    <tspan x="15" y="397.5"> </tspan>
+    <tspan x="15" y="408"> </tspan>
+    <tspan x="15" y="418.5"> </tspan>
+    <tspan x="15" y="429"> </tspan>
+    <tspan x="15" y="439.5"> </tspan>
+    <tspan x="15" y="450"> </tspan>
+    <tspan x="15" y="460.5"> </tspan>
+    <tspan x="15" y="471"> </tspan>
+    <tspan x="15" y="481.5"> </tspan>
+    <tspan x="15" y="492"> </tspan>
+    <tspan x="15" y="502.5"> </tspan>
+    <tspan x="15" y="513"> </tspan>
+    <tspan x="15" y="523.5"> </tspan>
   </text>
+
 
   <text x="390" y="30" fill="#d0ffd6" filter="url(#crt-glow)">
     <tspan x="390" y="30">Sudhan@GitHub</tspan>

@@ -7,6 +7,8 @@ import time
 import hashlib
 from PIL import Image
 import glob
+from PIL import Image, ImageOps
+
 
 # Fine-grained personal access token with All Repositories access:
 # Account permissions: read:Followers, read:Starring, read:Watching
@@ -300,9 +302,9 @@ def stars_counter(data):
     return total_stars
 
 
-def update_svg_ascii(root, is_dark=True, width=42):
+def update_svg_ascii(root, is_dark=True, width=72):
     """
-    Converts assets/avatar.* to ASCII and injects it into the SVG's .ascii <text> block.
+    Converts assets/avatar.* to high-detail 70-char ASCII and injects it into the SVG's .ascii block.
     """
     matches = glob.glob('assets/avatar.*')
     if not matches:
@@ -317,10 +319,13 @@ def update_svg_ascii(root, is_dark=True, width=42):
         return
 
     height = len(tspans)
-    chars = " .:-=+*#%@" if is_dark else "@%#*+=-:. "
+    # 70-character detailed ramp (matches 'Detailed' mode)
+    ramp = " .'`^\",:;Il!i><~+_-?][}{1)(|\\/tfjrxnuvczXYUJCLQ0OZmwqpdbkhao*#MW&8%B@$"
+    chars = ramp if is_dark else ramp[::-1]
 
     img = Image.open(matches[0]).convert('L')
-    img = img.resize((width, height))
+    img = ImageOps.autocontrast(img, cutoff=2)
+    img = img.resize((width, height), Image.Resampling.LANCZOS)
     pixels = list(img.getdata())
 
     for row in range(height):
@@ -329,6 +334,7 @@ def update_svg_ascii(root, is_dark=True, width=42):
             pixel = pixels[row * width + col]
             line += chars[pixel * (len(chars) - 1) // 255]
         tspans[row].text = line
+
 
 
 def svg_overwrite(filename, age_data, commit_data, star_data, repo_data, contrib_data, follower_data, loc_data):
