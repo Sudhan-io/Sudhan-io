@@ -11,7 +11,7 @@
 
   <text x="24" y="27" font-family="'Lucida Console', 'Courier New', monospace" font-size="11.5px">
     <tspan fill="#cf222e" font-weight="bold">[motd]</tspan>
-    <tspan dx="10" fill="#1f2328">Begin at once to live, and count each separate day as a separate life. — Seneca</tspan>
+    <tspan dx="10" fill="#1f2328">First say to yourself what you would be; then do what you must do. — Epictetus</tspan>
   </text>
   <text x="961" y="27" font-family="'Lucida Console', 'Courier New', monospace" font-size="10.5px"
         fill="#57606a" text-anchor="end">
