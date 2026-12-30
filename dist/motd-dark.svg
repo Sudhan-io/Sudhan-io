@@ -11,7 +11,7 @@
 
   <text x="24" y="27" font-family="'Lucida Console', 'Courier New', monospace" font-size="11.5px">
     <tspan fill="#ff2a2a" font-weight="bold">[motd]</tspan>
-    <tspan dx="10" fill="#9fd8b0">Knowing others is intelligence; knowing yourself is true wisdom. — Lao Tzu</tspan>
+    <tspan dx="10" fill="#9fd8b0">A journey of a thousand miles begins with a single step. — Lao Tzu</tspan>
   </text>
   <text x="961" y="27" font-family="'Lucida Console', 'Courier New', monospace" font-size="10.5px"
         fill="#4f7a5f" text-anchor="end">
